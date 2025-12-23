@@ -1,0 +1,46 @@
+{
+  "profile": {
+    "name": "CarlosEduardo",
+    "role": "Desenvolvedor Full Stack",
+    "description": "Apaixonado por criar soluções escaláveis e interfaces intuitivas. Especialista em resolver problemas complexos com código limpo.",
+    "github": "https://github.com/Carlosjunior4",
+    "linkedin": "https://linkedin.com/in/carlos-junior-3b532a31b"
+  },
+  "skills": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Python",
+    "Docker",
+    "Git",
+    "SQL",
+    "C#",
+    "java"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-commerce Dashboard",
+      "description": "Painel administrativo completo com gráficos e gestão de estoque em tempo real.",
+      "techs": ["React", "Chart.js", "Firebase"],
+      "link": "https://github.com/Carlosjunior4/ecommerce-dashboard.git",
+      "image": "https://placehold.co/600x400/1e293b/white?text=Dashboard"
+    },
+    {
+      "id": 2,
+      "title": "API de Autenticação",
+      "description": "Sistema robusto de login usando JWT, Refresh Tokens e criptografia.",
+      "techs": ["Node.js", "Express", "MongoDB"],
+      "link": "#",
+      "image": "https://placehold.co/600x400/1e293b/white?text=API+Auth"
+    },
+    {
+      "id": 3,
+      "title": "App de Tarefas",
+      "description": "Aplicação mobile-first para gestão de produtividade pessoal.",
+      "techs": ["Flutter", "Dart", "SQLite"],
+      "link": "#",
+      "image": "https://placehold.co/600x400/1e293b/white?text=App+Mobile"
+    }
+  ]
+}
